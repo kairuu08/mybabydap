@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for my baby</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Arial Black (sans serif)', bold;
+        background: linear-gradient(135deg, #9878b7, #d7abe6);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 200vh;
+        overflow: auto;
+    }
+
+    .popup {
+        background:#f9edfd;
+        padding: 70px;
+        width: 350px;
+        text-align: center;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        position: absolute;
+        animation: fadeIn 0.6s ease-in-out;
+    }
+
+    h1 {
+        color:#9878b7;
+    }
+
+    p {
+        font-size: 20px;
+        color: #000000;
+    }
+
+    button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 25px;
+        background: #d2afff;
+        color: rgb(0, 0, 0);
+        cursor: pointer;
+        font-size: 18px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #e63956;
+        transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hidden {
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<!-- First Popup -->
+<div class="popup" id="popup1">
+<body>
+    <img src="Purple pixel art 💜.jpg" width="200" 
+</div>
+    <h1>dedicated to miss dap</h1>
+    <p>made by yours truly, kairu. 💕</p>
+    </head>
+    <body>
+        <audio controls>
+            <source src="Jim Brickman, Martina McBride - Valentine (Lyrics).mp3"/>
+        </audio>
+    </body>
+    <br>
+    <button onclick="nextPopup(1)">continue</button>
+</div>
+
+<!-- Second Popup -->
+<div class="popup hidden" id="popup2">
+    <h1>Happy Valentine's Day, Baby!</h1>
+    <p>It’s already late. Should’ve been seen on February 14 HAHAHAHA
+        Before you click "Open"… just wanna say I tried my best, kahit simple lang siya. Sana magustuhan mo, bae.    
+    </p>
+    <button onclick="nextPopup(2)">open?</button>
+</div>
+
+<!-- Final Letter Popup -->
+<div class="popup hidden" id="popup3">
+    <h1>hi baby</h1>
+    <p>
+ pinagisipan ko talaga kung gagawin ko to. ayoko kasi na magmukhang pilit or sobra to, especially since we're still at the beginning of whatever this is. less than a month palang tayong nag uusap, and i really respect that. kasi kahit maaga pa, i still want to appreciate someone who's been making my days a little lighter lately. to be honest, i didn't expect anything when we first started talking. i thought it would just be casual conversations. pero somewhere along the way, i caught myself looking forward to your messages. i like how natural it feels, walang pressure sating dalawa, just two people slowly getting to know each other. and i appreciate that more than you probably realize. i appreciate the way you share little details about yourself. they make me understand you more, piece by piece. and honestly, naaalala kita dahil diyan. i hope you know how amazing you are. i wonder kung aware ka ba how special you really are, kasi sa sarili mo baka nakikita mo lang yung flaws mo, but for me, you’re perfect in so many ways. and there’s a part of me that really wants to be a part of your world, just so you can see for yourself how truly special and valuable you are. i want to be someone na palaging nandiyan for you, someone who can make you feel safe, loved, and cherished. step by step, moment by moment, gusto kong ipakita sa’yo kung gaano ka special sa akin. i don’t want to rush anything, I just want to be present, to slowly be there in your life in the little ways that matter. you make it so simple to feel comfortable, you’ve already made a space in my heart, and I think about you more than I expected to.
+
+i guess what i'm trying to say is.. thank you. thank you for letting me see little glimpses of you. thank you for making me smile even on day when everything else feels heavy. thank you for being patient and understanding. thank you for being someone i can genuinely care about. hindi ko alam kung ano yung tinadhanang mangyari satin, or kung saan to patungo, ang alam ko lang sa sarili ko, i want to keep appreciating you, learning about you, and slowly build something that feels natural and real. i feel lucky na nandiyan ka in my life, dap baby, even just at the start, and i hope i can make you feel just as special as you make me feel every single day. always remember na mahal na mahal kita, baby. 💜
+    </p>
+</div>
+
+<script>
+    function playMusic() {
+        document.getElementById("bgMusic").play();
+    }
+
+    function nextPopup(current) {
+        document.getElementById("popup" + current).classList.add("hidden");
+        document.getElementById("popup" + (current + 1)).classList.remove("hidden");
+    }
+
+    function restart() {
+        document.getElementById("popup3").classList.add("hidden");
+        document.getElementById("popup1").classList.remove("hidden");
+    }
+</script>
+
+</body>
+</html>
